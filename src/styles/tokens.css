@@ -1,0 +1,129 @@
+/* ==========================================================================
+   MCU ARCHIVE — DESIGN TOKENS
+   Diekstrak dari web profil pribadi Sausan Syakira R
+   Light mode: Lilac (#7C5CD6) | Dark mode: Pink Soft (#F5A3C7)
+   ========================================================================== */
+
+:root {
+  /* Palet Light Mode */
+  --color-bg: #FAFAF7;
+  --color-bg-subtle: #F3F2EC;
+  --color-surface: #FFFFFF;
+  --color-surface-elevated: #FFFFFF;
+  --color-surface-glass: rgba(250, 250, 247, 0.78);
+
+  --color-text: #18181B;
+  --color-text-secondary: #52525B;
+  --color-text-muted: #71717A;
+
+  /* Warna Aksen Utama: Lilac */
+  --color-primary: #7C5CD6;
+  --color-primary-hover: #6A49C4;
+  --color-primary-rgb: 124, 92, 214;
+  --color-primary-soft: #F1ECFC;
+  --color-primary-soft-strong: rgba(var(--color-primary-rgb), 0.18);
+  --color-primary-contrast: #FFFFFF;
+
+  /* Warna Semantik */
+  --color-danger: #DC2626;
+  --color-danger-soft: rgba(220, 38, 38, 0.1);
+  --color-success: #15803D;
+  --color-success-soft: rgba(21, 128, 61, 0.12);
+  --color-warning: #B45309;
+  --color-warning-soft: rgba(180, 83, 9, 0.12);
+
+  /* Border */
+  --color-border: rgba(24, 24, 27, 0.08);
+  --color-border-strong: rgba(24, 24, 27, 0.15);
+
+  /* Layered Soft Shadows */
+  --shadow-sm:
+    0 1px 2px rgba(24, 24, 27, 0.04),
+    0 2px 6px rgba(24, 24, 27, 0.03);
+  --shadow-md:
+    0 2px 4px rgba(24, 24, 27, 0.03),
+    0 8px 20px rgba(24, 24, 27, 0.06),
+    0 16px 32px rgba(24, 24, 27, 0.04);
+  --shadow-lg:
+    0 4px 8px rgba(24, 24, 27, 0.04),
+    0 14px 28px rgba(24, 24, 27, 0.08),
+    0 28px 56px rgba(24, 24, 27, 0.06);
+  --shadow-accent: 0 4px 14px rgba(var(--color-primary-rgb), 0.28);
+
+  /* Tipografi */
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* Spacing Scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-10: 40px;
+  --space-12: 48px;
+  --space-16: 64px;
+
+  /* Border Radius */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Layout */
+  --container-max: 1120px;
+  --nav-height: 72px;
+
+  /* Motion */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-fast: 0.2s;
+  --dur-base: 0.3s;
+  --dur-slow: 0.4s;
+}
+
+/* Palet Dark Mode */
+[data-theme='dark'] {
+  --color-bg: #0F0F12;
+  --color-bg-subtle: #16161B;
+  --color-surface: #18181E;
+  --color-surface-elevated: #1F1F27;
+  --color-surface-glass: rgba(15, 15, 18, 0.78);
+
+  --color-text: #F4F4F5;
+  --color-text-secondary: #B4B4BD;
+  --color-text-muted: #8E8E99;
+
+  /* Warna Aksen Dark Mode: Pink Soft */
+  --color-primary: #F5A3C7;
+  --color-primary-hover: #F9BAD6;
+  --color-primary-rgb: 245, 163, 199;
+  --color-primary-soft: rgba(245, 163, 199, 0.14);
+  --color-primary-soft-strong: rgba(var(--color-primary-rgb), 0.24);
+  --color-primary-contrast: #1A1020;
+
+  --color-danger: #F87171;
+  --color-danger-soft: rgba(248, 113, 113, 0.16);
+  --color-success: #4ADE80;
+  --color-success-soft: rgba(74, 222, 128, 0.15);
+  --color-warning: #FBBF24;
+  --color-warning-soft: rgba(251, 191, 36, 0.16);
+
+  --color-border: rgba(255, 255, 255, 0.09);
+  --color-border-strong: rgba(255, 255, 255, 0.18);
+
+  --shadow-sm:
+    0 1px 2px rgba(0, 0, 0, 0.32),
+    0 2px 8px rgba(0, 0, 0, 0.24);
+  --shadow-md:
+    0 2px 6px rgba(0, 0, 0, 0.35),
+    0 12px 28px rgba(0, 0, 0, 0.42),
+    0 0 0 1px rgba(255, 255, 255, 0.04);
+  --shadow-lg:
+    0 6px 14px rgba(0, 0, 0, 0.42),
+    0 20px 44px rgba(0, 0, 0, 0.55),
+    0 0 0 1px rgba(255, 255, 255, 0.06);
+  --shadow-accent: 0 4px 16px rgba(var(--color-primary-rgb), 0.28);
+}
