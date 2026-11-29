@@ -1,0 +1,115 @@
+.favorites-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.favorite-card {
+  padding: 20px;
+  border-radius: var(--radius-xl);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  transition:
+    box-shadow var(--dur-base) var(--ease),
+    border-color var(--dur-base) var(--ease);
+}
+
+.favorite-card:hover {
+  box-shadow: var(--shadow-md);
+  border-color: rgba(var(--color-primary-rgb), 0.25);
+}
+
+.favorite-card__top {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+.favorite-card__poster-link {
+  width: 110px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  flex-shrink: 0;
+}
+
+.favorite-card__poster {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+}
+
+.favorite-card__info {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+}
+
+.favorite-card__badges {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.favorite-card__title {
+  font-family: var(--font-display);
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: var(--color-text);
+}
+
+.favorite-card__title a:hover {
+  color: var(--color-primary);
+}
+
+.favorite-card__note {
+  padding: 14px 16px;
+  border-radius: var(--radius-md);
+  background: var(--color-bg);
+  border: 1px solid var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.favorite-card__note-text {
+  font-size: 0.9375rem;
+  color: var(--color-text);
+  line-height: 1.6;
+}
+
+.favorite-card__note-meta {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+.favorite-card__empty-note {
+  font-size: 0.9rem;
+  font-style: italic;
+  color: var(--color-text-muted);
+}
+
+.favorite-card__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.favorite-card__editor {
+  padding-top: 18px;
+  border-top: 1px solid var(--color-border);
+}
+
+@media (min-width: 640px) {
+  .favorite-card__top {
+    grid-template-columns: 110px 1fr;
+    align-items: start;
+  }
+}
