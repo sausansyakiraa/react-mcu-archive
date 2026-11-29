@@ -1,0 +1,41 @@
+.spinner-wrap {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 14px;
+  padding: 48px 24px;
+  text-align: center;
+}
+
+.spinner-ring {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: 3px solid var(--color-primary-soft);
+  border-top-color: var(--color-primary);
+  animation: spin 0.75s linear infinite;
+}
+
+.spinner-wrap--sm .spinner-ring {
+  width: 24px;
+  height: 24px;
+  border-width: 2.5px;
+}
+
+.spinner-wrap--lg .spinner-ring {
+  width: 52px;
+  height: 52px;
+  border-width: 3.5px;
+}
+
+.spinner-label {
+  font-size: 0.9375rem;
+  color: var(--color-text-secondary);
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
