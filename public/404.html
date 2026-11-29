@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>MCU Archive — Redirecting...</title>
+    <script>
+      (function () {
+        var path = window.location.pathname + window.location.search + window.location.hash;
+        sessionStorage.setItem('mcu-archive-redirect', path);
+        var base = document.querySelector('base');
+        var target = base ? base.getAttribute('href') : './';
+        window.location.replace(target);
+      })();
+    </script>
+  </head>
+  <body>
+    <noscript>
+      <p>Halaman tidak ditemukan. Silakan kembali ke <a href="./">beranda MCU Archive</a>.</p>
+    </noscript>
+  </body>
+</html>
