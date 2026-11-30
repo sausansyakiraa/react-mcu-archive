@@ -109,20 +109,6 @@ npm run preview
 
 ---
 
-## Checklist Screenshot Laporan
-- [ ] **Beranda (`/`)**: tampilan hero, rilisan terbaru, dan rating tertinggi (Light & Dark mode).
-- [ ] **Katalog (`/film`)**: pencarian, filter genre, filter Fase MCU, sorting, pagination, dan URL query params (`?q=...&phase=...&sort=...&page=...`).
-- [ ] **Detail Film (`/film/:id`)**: backdrop, poster, sinopsis, pemeran utama, trailer YouTube, dan tombol favorit.
-- [ ] **Form Validasi Catatan Pribadi**: contoh pesan error saat input kosong/tidak valid dan pesan sukses saat tersimpan.
-- [ ] **Halaman Favorit (`/favorit`)**: daftar film favorit dengan catatan pribadi yang dapat diedit.
-- [ ] **Loading, Error, dan Empty State**:
-  - Loading skeleton / spinner saat memuat data.
-  - Error state (uji dengan mengisi `VITE_TMDB_API_KEY` yang salah/kosong).
-  - Empty state (uji dengan kata kunci pencarian ngawur di `/film`).
-- [ ] **Responsivitas**: tampilan pada lebar layar 360px (mobile), 768px (tablet), dan 1280px (desktop).
-
----
-
 ## Atribusi & Disclaimer
 - Data film disediakan oleh TMDB. Aplikasi ini menggunakan TMDB API tetapi tidak didukung atau disertifikasi oleh TMDB.
 - Proyek ini adalah tugas kuliah non-komersial dan tidak berafiliasi dengan, disponsori, atau didukung oleh Marvel Studios / The Walt Disney Company. Marvel dan nama terkait adalah merek dagang pemiliknya masing-masing.
